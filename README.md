@@ -53,7 +53,8 @@ Always learning, always improving, and excited to solve real-world business prob
 
 # 📂 Featured Projects
 
-## 📊 Vendor Sales Performance Dashboard (https://github.com/ROHIT19K/Vendor_Sales_Performance_SQL_POWER-BI_Python)
+## 📊 Vendor Sales Performance Dashboard 
+(https://github.com/ROHIT19K/Vendor_Sales_Performance_SQL_POWER-BI_Python)
 
 - SQL
 - Python
@@ -65,7 +66,8 @@ Always learning, always improving, and excited to solve real-world business prob
 
 ---
 
-## 🏠 Housing Market Analysis (https://github.com/ROHIT19K/Housing-Sales-Analysis-DashBoard-Using-Google-Big-Query-Power-BI-)
+## 🏠 Housing Market Analysis
+(https://github.com/ROHIT19K/Housing-Sales-Analysis-DashBoard-Using-Google-Big-Query-Power-BI-)
 
 - SQL
 - Power BI
@@ -85,7 +87,8 @@ Always learning, always improving, and excited to solve real-world business prob
 
 ---
 
-## 🛍️👥 Product Sales & Customer Analytics (https://github.com/ROHIT19K/Product-Sales-Analysis-Using-SQL)
+## 🛍️👥 Product Sales & Customer Analytics 
+(https://github.com/ROHIT19K/Product-Sales-Analysis-Using-SQL)
 
 - SQL
 - Windows Functions 
