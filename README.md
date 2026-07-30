@@ -53,8 +53,7 @@ Always learning, always improving, and excited to solve real-world business prob
 
 # 📂 Featured Projects
 
-## 📊 Vendor Sales Performance Dashboard
-![Link](https://github.com/ROHIT19K/Vendor_Sales_Performance_SQL_POWER-BI_Python)
+## 📊 Vendor Sales Performance Dashboard (https://github.com/ROHIT19K/Vendor_Sales_Performance_SQL_POWER-BI_Python)
 
 - SQL
 - Python
@@ -66,8 +65,7 @@ Always learning, always improving, and excited to solve real-world business prob
 
 ---
 
-## 🏠 Housing Market Analysis
-![Link](https://github.com/ROHIT19K/Housing-Sales-Analysis-DashBoard-Using-Google-Big-Query-Power-BI-)
+## 🏠 Housing Market Analysis (https://github.com/ROHIT19K/Housing-Sales-Analysis-DashBoard-Using-Google-Big-Query-Power-BI-)
 
 - SQL
 - Power BI
@@ -77,7 +75,7 @@ Always learning, always improving, and excited to solve real-world business prob
 ---
 
 ## 💳 Loan Risk Analytics Dashboard
-![Link](https://github.com/ROHIT19K/Loan-Risk-Analytics-Monitoring-Dashboard-Using-Power-BI-)
+(https://github.com/ROHIT19K/Loan-Risk-Analytics-Monitoring-Dashboard-Using-Power-BI-)
 
 - SQL Server
 - Power BI Service
@@ -87,8 +85,7 @@ Always learning, always improving, and excited to solve real-world business prob
 
 ---
 
-## 🛍️👥 Product Sales & Customer Analytics
-![Project Link] (https://github.com/ROHIT19K/Product-Sales-Analysis-Using-SQL)
+## 🛍️👥 Product Sales & Customer Analytics (https://github.com/ROHIT19K/Product-Sales-Analysis-Using-SQL)
 
 - SQL
 - Windows Functions 
@@ -101,12 +98,5 @@ Always learning, always improving, and excited to solve real-world business prob
 
 📧 Email (kumarrohitai1904@gmail.com)
 
-```
-kumarrohitai1904@gmail.com
-```
-
 💼 LinkedIn (https://www.linkedin.com/in/rohit-kumar-analyst/)
 
-```
-https://www.linkedin.com/in/rohit-kumar-analyst/
-```
