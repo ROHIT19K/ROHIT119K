@@ -88,7 +88,7 @@ Always learning, always improving, and excited to solve real-world business prob
 ---
 
 ## 🛍️👥 Product Sales & Customer Analytics
-![Link](https://github.com/ROHIT19K/Product-Sales-Analysis-Using-SQL)
+![Project Link] (https://github.com/ROHIT19K/Product-Sales-Analysis-Using-SQL)
 
 - SQL
 - Windows Functions 
@@ -99,13 +99,13 @@ Always learning, always improving, and excited to solve real-world business prob
 
 # 📫 Connect with Me
 
-📧 Email
+📧 Email (kumarrohitai1904@gmail.com)
 
 ```
 kumarrohitai1904@gmail.com
 ```
 
-💼 LinkedIn
+💼 LinkedIn (https://www.linkedin.com/in/rohit-kumar-analyst/)
 
 ```
 https://www.linkedin.com/in/rohit-kumar-analyst/
