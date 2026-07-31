@@ -2,7 +2,7 @@
 # Hi 👋, I'm Rohit Kumar
 
 Aspiring **Data Analyst** passionate about turning data into meaningful insights and business decisions.
-Skilled in SQL, Python, Power BI, Excel, Tableau (Basic), Statistics , data visualization, Foundational Knowledge of SnowFlake and Cloud Like AWS, Azure, GCP . with hands-on experience building end-to-end analytics projects.
+Skilled in SQL, Python, Power BI, Excel, Statistics , data visualization, Fondational Knowledge of SnowFlake and Cloud Like AWS, Azure . with hands-on experience building end-to-end analytics projects.
 Always learning, always improving, and excited to solve real-world business problems through data.
 </p>
 
@@ -45,7 +45,7 @@ Always learning, always improving, and excited to solve real-world business prob
 
 - AWS
 - Azure
-- GCP
+
 
 ### Snowflake (Basic)
 
